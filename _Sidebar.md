@@ -43,8 +43,6 @@
 
 ## Help
 - [[Troubleshooting|Troubleshooting]]
-- [[Notes|Notes]]
-- [[Notes|Notes-2]]
 
 ## Other
 - [[Support & Issues|Support-and-Issues]]
