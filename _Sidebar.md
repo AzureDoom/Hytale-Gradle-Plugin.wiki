@@ -37,7 +37,6 @@
 - [[Included Tasks|Included-Tasks]]
 - [[Task Reference|Task-Reference]]
 - [[Repositories|Repositories]]
-- [[Version Compatibility|Version-Compatibility]]
 - [[Gradle Compatibility|Gradle-Compatibility]]
 - [[CI Usage|CI-Usage]]
 
