@@ -13,9 +13,9 @@ validation, local server runs, IDE-friendly decompiled source attachment, and op
 
 | Topic | Page |
 |---|---|
-| Quickstart | [[Quickstart|Quickstart]] |
-| Multi-Project Setup | [[Multi-Project Setup|Multi-Project-Setup]] |
-| Configuration | [[Configuration|Configuration]] |
-| Extension Reference | [[Extension Reference|Extension-Reference]] |
-| Task Reference | [[Task Reference|Task-Reference]] |
-| Troubleshooting | [[Troubleshooting|Troubleshooting]] |
+| Quickstart | [Quickstart](Quickstart) |
+| Multi-Project Setup | [Multi-Project Setup](Multi-Project-Setup) |
+| Configuration | [Configuration](Configuration) |
+| Extension Reference | [Extension Reference](Extension-Reference) |
+| Task Reference | [Task Reference](Task-Reference) |
+| Troubleshooting | [Troubleshooting](Troubleshooting) |
