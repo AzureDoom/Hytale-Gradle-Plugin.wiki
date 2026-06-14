@@ -18,7 +18,8 @@ dependencies {
     // Version can be found from Changelog button
     vineImplementation 'modtale:Project_ID:Version@jar'
     
-    // Example of Modifold dependency. Can be founf from link like so: https://modifold.com/mod/projectSlug/version/versionID
+    // Example of Modifold dependency. 
+    // Can be found from link like so: https://modifold.com/mod/projectSlug/version/versionID
     vineImplementation 'modifold:projectSlug:versionID'
 }
 ```
