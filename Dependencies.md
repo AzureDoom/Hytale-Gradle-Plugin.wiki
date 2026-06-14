@@ -12,6 +12,14 @@ dependencies {
 
     // Optional IDE source attachment target
     vineDecompileTargets 'curse.maven:hexcodes-1448311:8166165'
+
+    // Example of Modtale dependency.
+    // Project_ID found on right side of project
+    // Version can be found from Changelog button
+    vineImplementation 'Project_ID:Version@jar'
+    
+    // Example of Modifold dependency. Can be founf from link like so: https://modifold.com/mod/projectSlug/version/versionID
+    vineImplementation 'modifold:projectSlug:versionID'
 }
 ```
 
