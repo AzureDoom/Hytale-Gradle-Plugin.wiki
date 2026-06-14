@@ -17,6 +17,9 @@
 | `decompileServerJar`                        | internal | Decompiles Hytale server sources                                | Internal source pipeline           |
 | `injectServerJavadocsIntoDecompiledSources` | internal | Injects hosted Hytale API docs into decompiled server sources   | Internal source pipeline           |
 | `setupHytaleDev`                            | `hytale` | Prepares IDE sources and downloads assets                       | First-time setup                   |
+| `cleanHytaleGenerated`                      | `hytale` | Removes project-local Hytale generated outputs                  | Regenerate IDE/source artifacts    |
+| `cleanHytaleAssetsCache`                    | `hytale` | Removes cached Hytale assets / generated assets cache           | Refresh stale assets               |
+| `cleanHytaleGlobalCache`                    | `hytale` | Removes global Hytale decompile and Javadoc caches              | Force full global regeneration     |
 | `hytaleJvmDoctor`                           | `hytale` | Prints JVM debug / hot swap diagnostics                         | Debugging hot swap setup           |
 
 ---
