@@ -31,6 +31,7 @@
 - [[prepareDecompiledSourcesForIde|prepareDecompiledSourcesForIde]]
 - [[Development Workflow|Development-Workflow]]
 - [[Hytale Server Dependency|Hytale-Server-Dependency]]
+- [[Cleaning Generated Files and Caches|Cleaning-Generated-Files-and-Caches]]
 
 ## Reference
 - [[Features|Features]]
