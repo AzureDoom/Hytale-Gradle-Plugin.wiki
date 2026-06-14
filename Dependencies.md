@@ -16,7 +16,7 @@ dependencies {
     // Example of Modtale dependency.
     // Project_ID found on right side of project
     // Version can be found from Changelog button
-    vineImplementation 'Project_ID:Version@jar'
+    vineImplementation 'modtale:Project_ID:Version@jar'
     
     // Example of Modifold dependency. Can be founf from link like so: https://modifold.com/mod/projectSlug/version/versionID
     vineImplementation 'modifold:projectSlug:versionID'
