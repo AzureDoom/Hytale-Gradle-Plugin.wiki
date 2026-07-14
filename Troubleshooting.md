@@ -68,7 +68,7 @@ Or globally via `gradle.properties`, without touching individual mod build scrip
 hytools.repos.disableCurseMaven=true
 ```
 
-See [Repositories](#repositories) for the full list of toggles. Note that disabling a repository does not remove any dependencies you've declared against it — if the build then fails to resolve, that dependency simply cannot resolve until the repository is re-enabled or the outage passes.
+See [Extension References](https://github.com/AzureDoom/Hytale-Gradle-Plugin/wiki/Extension-Reference#extension-reference) for the full list of toggles. Note that disabling a repository does not remove any dependencies you've declared against it — if the build then fails to resolve, that dependency simply cannot resolve until the repository is re-enabled or the outage passes.
 
 
 ## Missing `hytaleVersion`
