@@ -21,6 +21,56 @@ Use it when:
 - manifest values look wrong
 - expected dependency sources are not showing up
 
+## A required or optional alias does not update the manifest
+
+`requiredDependency` and `optionalDependency` configure Gradle classpaths only. They cannot derive the Hytale manifest group, plugin name, or accepted version range from arbitrary Maven coordinates.
+
+Declare both sides explicitly:
+
+```gradle
+dependencies {
+    requiredDependency 'com.example:economy-plugin:1.2.0'
+    optionalDependency 'com.example:placeholder-plugin:2.0.0'
+}
+
+hytaleTools {
+    manifestDependencies = 'Example:Economy=*'
+    manifestOptionalDependencies = 'Example:Placeholder=*'
+}
+```
+
+## A dependency plugin cannot be found or its API is not loaded
+
+Check both the Gradle configuration and the plugin manifest:
+
+1. Use `vineImplementation` when your code references the dependency's classes and the dependency must run locally.
+2. Use `vineMod` only when the plugin should be installed into `run/mods` without shared-classpath access.
+3. Ensure the dependency jar contains `manifest.json` at the root. Without it, `vineImplementation` treats the jar as a normal library and does not copy it into `run/mods`.
+4. Declare the runtime dependency in your own `manifestDependencies` when Hytale must load it before your plugin.
+5. Run `./gradlew prepareRunServer --info` or `./gradlew stageAllModAssets --info` and look for whether the dependency was logged as a plugin or a library.
+6. Remove stale manual copies from `run/mods`; plugin-managed staged entries are cleaned automatically, but unrelated files are intentionally preserved.
+
+A compile dependency alone does not establish Hytale plugin load ordering. The Gradle dependency and the manifest dependency serve different purposes.
+
+## Build fails because a maven repository is unreachable
+
+If a build fails with a connection error or timeout pointing at one of the optional mavens (CurseMaven, AzureDoom Maven, PlaceholderAPI, Hytale Modding Maven, Hytale-Mods.info Maven), the Modtale resolver, or Modifold, that host is likely temporarily down. Disable it while it recovers:
+
+```gradle
+hytaleTools {
+    disableCurseMaven = true
+}
+```
+
+Or globally via `gradle.properties`, without touching individual mod build scripts:
+
+```properties
+hytools.repos.disableCurseMaven=true
+```
+
+See [Repositories](#repositories) for the full list of toggles. Note that disabling a repository does not remove any dependencies you've declared against it — if the build then fails to resolve, that dependency simply cannot resolve until the repository is re-enabled or the outage passes.
+
+
 ## Missing `hytaleVersion`
 
 If `hytaleVersion` is not set and no `vineServerJar` is declared,
