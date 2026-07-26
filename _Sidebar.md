@@ -7,6 +7,8 @@
 - [[Quickstart|Quickstart]]
 - [[Hot Swap Quickstart|Hot-Swap-Quickstart]]
 - [[Usage|Usage]]
+- [[Running and Customizing the Development Server|Running-and-Customizing-the-Development-Server]]
+- [[VS Code Setup|VS-Code-Setup]]
 
 ## Workspace
 - [[Multi-Project Setup|Multi-Project-Setup]]
@@ -32,6 +34,7 @@
 - [[Development Workflow|Development-Workflow]]
 - [[Hytale Server Dependency|Hytale-Server-Dependency]]
 - [[Cleaning Generated Files and Caches|Cleaning-Generated-Files-and-Caches]]
+- [[Runtime Dependency Staging|Runtime-Dependency-Staging]]
 
 ## Reference
 - [[Features|Features]]
